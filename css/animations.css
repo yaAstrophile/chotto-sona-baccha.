@@ -1,0 +1,6 @@
+@keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.09)}24%{transform:scale(1)}36%{transform:scale(1.05)}48%{transform:scale(1)}}
+@keyframes loadline{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+@keyframes slowspin{to{transform:rotate(360deg)}}
+@keyframes sparkle{from{transform:scale(.7) rotate(0);opacity:.35}to{transform:scale(1.25) rotate(25deg);opacity:1}}
+@keyframes halo{0%,100%{transform:scale(.92);opacity:.6}50%{transform:scale(1.08);opacity:1}}
+@keyframes fall{0%{transform:translate3d(0,-10vh,0) rotate(0deg);opacity:0}10%{opacity:.55}90%{opacity:.35}100%{transform:translate3d(70px,110vh,0) rotate(360deg);opacity:0}}

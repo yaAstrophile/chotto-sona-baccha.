@@ -1,0 +1,19 @@
+@media(max-width:600px){
+ .scene{padding-left:22px;padding-right:22px}
+ .hero{gap:12px}
+ .envelope-wrap{height:155px}
+ .envelope{transform:scale(.88)}
+ .hero__title{font-size:clamp(45px,13vw,65px)}
+ .birthday__number{font-size:48vw}
+ .birthday__title{margin-top:-16vw;font-size:clamp(39px,11vw,58px)}
+ .section-title{font-size:clamp(42px,12vw,62px)}
+ .gift{transform:scale(.9);margin:20px auto 5px}
+ .letter-card{padding:42px 25px}
+ .letter-card:before{inset:8px}
+ .final-heart{transform:scale(.85);margin-bottom:0}
+ .finale__title{font-size:clamp(37px,10vw,54px)}
+ .scroll-cue{bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
